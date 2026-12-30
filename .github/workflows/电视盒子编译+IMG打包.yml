@@ -140,7 +140,7 @@ on:
           - 6.6.52
           - 5.10.1
           - 5.15.1
-          - 6.1.112
+          - 6.1.196
       auto_kernel:
         description: "Auto use the latest kernel"
         required: false
