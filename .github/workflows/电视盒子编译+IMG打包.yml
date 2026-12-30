@@ -141,6 +141,7 @@ on:
           - 5.10.1
           - 5.15.1
           - 6.1.196
+          - 6.12.123
       auto_kernel:
         description: "Auto use the latest kernel"
         required: false
